@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qadimgi Misr Tili - Qadimiy Tillarium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+        .ancient-font { font-family: 'Cinzel', serif; }
+        body { font-family: 'Lato', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #1f2937 0%, #4b5563 25%, #6b7280 50%, #1f2937 100%); }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(156, 163, 175, 0.3); }
+        .lesson-card { background: linear-gradient(145deg, rgba(31, 41, 55, 0.6), rgba(75, 85, 99, 0.4)); }
+        .glow { box-shadow: 0 0 30px rgba(156, 163, 175, 0.3); }
+        .hieroglyph { font-size: 48px; line-height: 1; }
+    </style>
+</head>
+<body class="bg-gray-900">
+    <nav class="fixed top-0 w-full bg-gray-900/95 backdrop-blur-md shadow-xl z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between py-3">
+                <a href="index.html" class="flex items-center gap-3 mb-3 md:mb-0">
+                    <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-scroll text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-white ancient-font">Qadimiy Tillarium</h1>
+                        <p class="text-xs text-gray-400">Arxeologlar Uchun</p>
+                    </div>
+                </a>
+                <div class="flex flex-wrap justify-center gap-1 md:gap-2">
+                    <a href="greek.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-purple-600/30 rounded-lg transition">🇬🇷 Yunon</a>
+                    <a href="latin.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-blue-600/30 rounded-lg transition">🇮🇹 Lotin</a>
+                    <a href="sanskrit.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-orange-600/30 rounded-lg transition">🇮🇳 Sanskrit</a>
+                    <a href="old-turkic.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-green-600/30 rounded-lg transition">🐎 Eski Turk</a>
+                    <a href="old-uzbek.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-amber-600/30 rounded-lg transition">🇺🇿 Eski O'zbek</a>
+                    <a href="aramaic.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-red-600/30 rounded-lg transition">☪️ Aramcha</a>
+                    <a href="egyptian.html" class="px-3 py-2 text-sm bg-gray-600 text-white rounded-lg">🇪🇬 Misrcha</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient pt-28 pb-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <span class="text-7xl mb-4 block">🇪🇬</span>
+                <h1 class="ancient-font text-5xl md:text-6xl font-bold text-white mb-4">Qadimgi Misrcha</h1>
+                <p class="text-xl text-gray-200 max-w-2xl mx-auto">Hieroglyph - Piramidalarning siri</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <div class="grid lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 space-y-8">
+                <section class="bg-gray-800 rounded-2xl p-8 glow">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-info-circle text-gray-400"></i> Til Haqida Umumiy Ma'lumot
+                    </h2>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-gray-400 font-bold mb-2">🗣️ Nomi</h3>
+                            <p class="text-gray-300">R-ṯr.n-km.t (mdw nṯr)</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-gray-400 font-bold mb-2">📅 Davr</h3>
+                            <p class="text-gray-300">Miloddan avvalgi 3200 - Milodiy 400</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-gray-400 font-bold mb-2">🌍 Oilasi</h3>
+                            <p class="text-gray-300">Afroosiyo tillari, Misr tarmoq</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-gray-400 font-bold mb-2">🏛️ Yozuv</h3>
+                            <p class="text-gray-300">Hieroglif, Hieratik, Demotik</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-gray-400 font-bold mb-2">👤 Yaratuvchi</h3>
+                            <p class="text-gray-300">Noma'lum</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-gray-400 font-bold mb-2">📍 Mamlakat</h3>
+                            <p class="text-gray-300">Qadimgi Misr</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-history text-gray-400"></i> Hieroglif Yozuvi
+                    </h2>
+                    <div class="space-y-4 text-gray-300">
+                        <p>Hieroglif - "muqaddas naqshlar" ma'nosini bildiradi. U 24 ta unilu, 24 ta bittalik va ko'p bittalik belgilardan iborat edi.</p>
+                        <div class="grid grid-cols-6 md:grid-cols-8 gap-3 mb-6">
+                            <div class="bg-gray-700/50 rounded-lg p-3 text-center hieroglyph">𓀀</div>
+                            <div class="bg-gray-700/50 rounded-lg p-3 text-center hieroglyph">𓁿</div>
+                            <div class="bg-gray-700/50 rounded-lg p-3 text-center hieroglyph">𓂀</div>
+                            <div class="bg-gray-700/50 rounded-lg p-3 text-center hieroglyph">𓃀</div>
+                            <div class="bg-gray-700/50 rounded-lg p-3 text-center hieroglyph">𓄿</div>
+                            <div class="bg-gray-700/50 rounded-lg p-3 text-center hieroglyph">𓅓</div>
+                            <div class="bg-gray-700/50 rounded-lg p-3 text-center hieroglyph">𓆓</div>
+                            <div class="bg-gray-700/50 rounded-lg p-3 text-center hieroglyph">𓇋</div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="bg-gray-700/50 rounded-lg p-4">
+                                <h4 class="text-gray-400 font-bold mb-2">Unililar (monoglot):</h4>
+                                <p class="text-sm">𓇋 = i, y | 𓅓 = w | 𓃠 = b | 𓎛 = a</p>
+                            </div>
+                            <div class="bg-gray-700/50 rounded-lg p-4">
+                                <h4 class="text-gray-400 font-bold mb-2">Bittalik (logogram):</h4>
+                                <p class="text-sm">𓁿 = nfr (yaxshi) | 𓀀 = r' (quyosh)</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-pyramid text-gray-400"></i> Mashhur Belgi va So'zlar
+                    </h2>
+                    <div class="space-y-4">
+                        <div class="bg-gray-700/50 rounded-xl p-6">
+                            <div class="flex items-center gap-6 mb-4">
+                                <div class="hieroglyph">𓁹</div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-white">Ankh - Hayot</h4>
+                                    <p class="text-gray-400">"Tez yoki tiriklik xochi" - Misrning eng mashhur belgisi</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-6">
+                            <div class="flex items-center gap-6 mb-4">
+                                <div class="hieroglyph">𓀀</div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-white">Ra - Quyosh xudosi</h4>
+                                    <p class="text-gray-400">Falkon boshli quyosh xudosi - fir'avnlar ajdodi</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-6">
+                            <div class="flex items-center gap-6 mb-4">
+                                <div class="hieroglyph">𓁿</div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-white">Nefer - Yaxshi, Chiroyli</h4>
+                                    <p class="text-gray-400">"Nefertiti" nomida uchraydi - "chiroyli ayol"</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-6">
+                            <div class="flex items-center gap-6 mb-4">
+                                <div class="hieroglyph">𓂋</div>
+                                <div>
+                                    <h4 class="text-xl font-bold text-white">Ra - Og'iz</h4>
+                                    <p class="text-gray-400">Og'iz belgsi - so'z boshlanishida ishlatiladi</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-graduation-cap text-gray-400"></i> Boshlang'ich Darslar
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 1-Dars: Fir'avn ismlari</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="hieroglyph text-3xl mb-2">𓇳 𓃀 𓎡</p>
+                                    <p class="text-gray-400">Ramesses II - "Ra tug'ilgan"</p>
+                                    <p class="text-sm text-gray-500">Miloddan avvalgi 1279</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="hieroglyph text-3xl mb-2">𓇳 𓃭 𓂋 𓆑</p>
+                                    <p class="text-gray-400">Tutankhamun - "Amun tirik"</p>
+                                    <p class="text-sm text-gray-500">Miloddan avvalgi 1323</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 2-Dars: Raqamlar</h3>
+                            <div class="grid grid-cols-5 gap-3">
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg">
+                                    <p class="hieroglyph text-2xl mb-1">𓏺</p>
+                                    <p class="text-gray-400">1</p>
+                                </div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg">
+                                    <p class="hieroglyph text-2xl mb-1">𓏻</p>
+                                    <p class="text-gray-400">2</p>
+                                </div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg">
+                                    <p class="hieroglyph text-2xl mb-1">𓏼</p>
+                                    <p class="text-gray-400">3</p>
+                                </div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg">
+                                    <p class="hieroglyph text-2xl mb-1">𓏽</p>
+                                    <p class="text-gray-400">4</p>
+                                </div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg">
+                                    <p class="hieroglyph text-2xl mb-1">𓏾</p>
+                                    <p class="text-gray-400">5</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 3-Dars: Asosiy So'zlar</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="hieroglyph text-3xl mb-2">𓁹</p>
+                                    <p class="text-gray-400">Ankh - Hayot</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="hieroglyph text-3xl mb-2">𓃭</p>
+                                    <p class="text-gray-400">Ka - Jon, rux</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="hieroglyph text-3xl mb-2">𓇋</p>
+                                    <p class="text-gray-400">I - Men</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="hieroglyph text-3xl mb-2">𓄿</p>
+                                    <p class="text-gray-400">A - Suv</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-scroll text-gray-400"></i> Rosette Toshhi
+                    </h2>
+                    <div class="bg-gray-700/50 rounded-xl p-6">
+                        <div class="flex flex-col md:flex-row items-center gap-6">
+                            <div class="hieroglyph text-6xl">𓊪</div>
+                            <div>
+                                <h4 class="text-xl font-bold text-white mb-2">Rosetta Stone (1799)</h4>
+                                <p class="text-gray-400 mb-2">Uch tilda yozilgan:
+
+                                <p class="text-gray-300 mt-4">1. Hieroglif (Muqaddas yozuv)</p>
+                                <p class="text-gray-300">2. Demotik (Oddiy yozuv)</p>
+                                <p class="text-gray-300">3. Qadimgi yunoncha</p>
+                                
+                                <p class="text-gray-400 mt-4">Bu tosh Jean-Francois Champollion ga hierogliflarni o'qishga yordam berdi (1822).</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-gray-800 rounded-2xl p-6 sticky top-24">
+                    <h3 class="ancient-font text-xl font-bold text-white mb-4">📊 Hozirgi Ahamiyati</h3>
+                    <div class="space-y-4">
+                        <div class="bg-gray-700/50 border border-gray-600/30 rounded-lg p-4">
+                            <p class="text-gray-400 font-bold mb-2">📜 Tarixiy Ahamiyat</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Piramida yozuvlari</li>
+                                <li>• Qabrlar devorlari</li>
+                                <li>• Fir'avn dekretlari</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-700/50 border border-gray-600/30 rounded-lg p-4">
+                            <p class="text-gray-400 font-bold mb-2">🔬 Arxeologiya uchun</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Qadimgi matnlarni o'qish</li>
+                                <li>• Sargardonish kalendari</li>
+                                <li>• Din va afsonalar</li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-700/50 border border-gray-600/30 rounded-lg p-4">
+                            <p class="text-gray-400 font-bold mb-2">📚 O'rganish Manbalari</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Champollion's Grammar</li>
+                                <li>• Gardiner's Signs</li>
+                                <li>• Wikimedia Commons</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-gray-600 to-gray-800 rounded-2xl p-6">
+                    <h3 class="ancient-font text-xl font-bold text-white mb-4">💡 Bilimingizni Sinab Ko'ring</h3>
+                    <div class="bg-white/10 rounded-lg p-4">
+                        <p class="text-white font-medium mb-3">Qaysi belgi "Hayot" ma'nosini bildiradi?</p>
+                        <button onclick="this.classList.add('bg-green-600'); this.classList.remove('bg-white/20')" class="w-full bg-white/20 hover:bg-white/30 text-white py-2 rounded-lg transition mb-2">𓁹 Ankh</button>
+                        <button onclick="this.classList.add('bg-red-600'); this.classList.remove('bg-white/20')" class="w-full bg-white/20 hover:bg-white/30 text-white py-2 rounded-lg transition mb-2">𓀀 Ra</button>
+                        <button onclick="this.classList.add('bg-red-600'); this.classList.remove('bg-white/20')" class="w-full bg-white/20 hover:bg-white/30 text-white py-2 rounded-lg transition">𓁿 Nefer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-950 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <a href="index.html" class="inline-flex items-center gap-2 text-gray-400 hover:text-gray-300 transition">
+                <i class="fas fa-arrow-left"></i> Bosh sahifaga qaytish
+            </a>
+            <p class="text-gray-500 text-sm mt-4">&copy; 2026 Qadimiy Tillarium</p>
+        </div>
+    </footer>
+</body>
+</html>

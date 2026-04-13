@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aramcha - Qadimiy Tillarium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=FrankRuehl:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+        .ancient-font { font-family: 'Cinzel', serif; }
+        .aramaic { font-family: 'FrankRuehl', 'Times New Roman', serif; }
+        body { font-family: 'Lato', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #7f1d1d 0%, #dc2626 25%, #ef4444 50%, #7f1d1d 100%); }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(239, 68, 68, 0.3); }
+        .lesson-card { background: linear-gradient(145deg, rgba(127, 29, 29, 0.6), rgba(220, 38, 38, 0.4)); }
+        .glow { box-shadow: 0 0 30px rgba(239, 68, 68, 0.3); }
+        .hebrew { direction: rtl; }
+    </style>
+</head>
+<body class="bg-gray-900">
+    <nav class="fixed top-0 w-full bg-gray-900/95 backdrop-blur-md shadow-xl z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between py-3">
+                <a href="index.html" class="flex items-center gap-3 mb-3 md:mb-0">
+                    <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-scroll text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-white ancient-font">Qadimiy Tillarium</h1>
+                        <p class="text-xs text-gray-400">Arxeologlar Uchun</p>
+                    </div>
+                </a>
+                <div class="flex flex-wrap justify-center gap-1 md:gap-2">
+                    <a href="greek.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-purple-600/30 rounded-lg transition">🇬🇷 Yunon</a>
+                    <a href="latin.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-blue-600/30 rounded-lg transition">🇮🇹 Lotin</a>
+                    <a href="sanskrit.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-orange-600/30 rounded-lg transition">🇮🇳 Sanskrit</a>
+                    <a href="old-turkic.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-green-600/30 rounded-lg transition">🐎 Eski Turk</a>
+                    <a href="old-uzbek.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-amber-600/30 rounded-lg transition">🇺🇿 Eski O'zbek</a>
+                    <a href="aramaic.html" class="px-3 py-2 text-sm bg-red-600 text-white rounded-lg">☪️ Aramcha</a>
+                    <a href="egyptian.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-gray-600/30 rounded-lg transition">🇪🇬 Misrcha</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient pt-28 pb-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <span class="text-7xl mb-4 block">☪️</span>
+                <h1 class="ancient-font text-5xl md:text-6xl font-bold text-white mb-4">Aramcha</h1>
+                <p class="text-xl text-red-100 max-w-2xl mx-auto">ܠܫܢܐ ܐܪܡܝܐ - Iso Masihning ona tili</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <div class="grid lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 space-y-8">
+                <section class="bg-gray-800 rounded-2xl p-8 glow">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-info-circle text-red-400"></i> Til Haqida Umumiy Ma'lumot
+                    </h2>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-red-400 font-bold mb-2">🗣️ Nomi</h3>
+                            <p class="text-gray-300">Aramcha (ܠܫܢܐ ܐܪܡܝܐ)</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-red-400 font-bold mb-2">📅 Davr</h3>
+                            <p class="text-gray-300">Miloddan avvalgi 1100 - Hozirgi kungacha</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-red-400 font-bold mb-2">🌍 Oilasi</h3>
+                            <p class="text-gray-300">Semit tillari, Shimoliy g'arb</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-red-400 font-bold mb-2">🏛️ Yozuv</h3>
+                            <p class="text-gray-300">Surya (سرياني) yozuvi</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-red-400 font-bold mb-2">👤 Yaratuvchi</h3>
+                            <p class="text-gray-300">Aram xalqi</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-red-400 font-bold mb-2">📍 Mamlakat</h3>
+                            <p class="text-gray-300">Shom (Suriya), Iroq, Falastin</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-history text-red-400"></i> Tarix
+                    </h2>
+                    <div class="space-y-4 text-gray-300">
+                        <p>Aramcha - eng qadimgi Semit tillaridan biri. Bu til O'rtayerdagi va Mesopotamiyada savdo va diplomatik til sifatida keng tarqalgan edi.</p>
+                        <div class="grid md:grid-cols-2 gap-4 mt-6">
+                            <div class="bg-red-900/30 border border-red-500/30 rounded-xl p-4">
+                                <h4 class="text-red-400 font-bold mb-2">Diniy Ahamiyat</h4>
+                                <p class="text-sm">Iso Masih va Havariylar aramcha gapirgan.</p>
+                            </div>
+                            <div class="bg-orange-900/30 border border-orange-500/30 rounded-xl p-4">
+                                <h4 class="text-orange-400 font-bold mb-2">Talmut til</h4>
+                                <p class="text-sm">Yahudiy Talmut asosan aramchada yozilgan.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-book text-red-400"></i> Syriac (Surayni) Yozuvi
+                    </h2>
+                    <div class="grid grid-cols-6 md:grid-cols-8 gap-2 mb-6">
+                        <div class="bg-gray-700/50 rounded-lg p-2 text-center aramaic text-xl text-red-300">ܐ</div>
+                        <div class="bg-gray-700/50 rounded-lg p-2 text-center aramaic text-xl text-red-300">ܒ</div>
+                        <div class="bg-gray-700/50 rounded-lg p-2 text-center aramaic text-xl text-red-300">ܓ</div>
+                        <div class="bg-gray-700/50 rounded-lg p-2 text-center aramaic text-xl text-red-300">ܕ</div>
+                        <div class="bg-gray-700/50 rounded-lg p-2 text-center aramaic text-xl text-red-300">ܗ</div>
+                        <div class="bg-gray-700/50 rounded-lg p-2 text-center aramaic text-xl text-red-300">ܘ</div>
+                        <div class="bg-gray-700/50 rounded-lg p-2 text-center aramaic text-xl text-red-300">ܙ</div>
+                        <div class="bg-gray-700/50 rounded-lg p-2 text-center aramaic text-xl text-red-300">ܚ</div>
+                    </div>
+                    <div class="bg-red-900/30 border border-red-500/30 rounded-lg p-4">
+                        <p class="text-red-400 font-bold mb-2">Eslatma:</p>
+                        <p class="text-gray-400">Syriac yozuvi chapdan o'ngga yoziladi. U Arab yozuvining ajdodi hisoblanadi.</p>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-graduation-cap text-red-400"></i> Boshlang'ich Darslar
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 1-Dars: Asosiy So'zlar</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="aramaic text-3xl text-red-300 mb-2">ܫܠܡܐ</p>
+                                    <p class="text-gray-400">Shlama - Salom</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="aramaic text-3xl text-red-300 mb-2">ܐܒܐ</p>
+                                    <p class="text-gray-400">Abba - Ota</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="aramaic text-3xl text-red-300 mb-2">ܒܪܐ</p>
+                                    <p class="text-gray-400">Bar - O'g'il</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="aramaic text-3xl text-red-300 mb-2">ܪܘܚܐ</p>
+                                    <p class="text-gray-400">Ruha - Ruh, jon</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 2-Dars: Din so'zlari</h3>
+                            <div class="bg-red-900/30 border border-red-500/30 rounded-lg p-5">
+                                <p class="aramaic text-3xl text-red-200 mb-3">ܡܫܝܚܐ</p>
+                                <p class="text-gray-300 italic mb-2">Mshiḥa - Masih</p>
+                                <p class="text-gray-400">"Meshiho" - Iso Masih ismi</p>
+                            </div>
+                        </div>
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 3-Dars: Raqamlar</h3>
+                            <div class="grid grid-cols-5 gap-3">
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg"><p class="aramaic text-2xl text-red-300">ܚܕ</p><p class="text-gray-400">ḥad</p></div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg"><p class="aramaic text-2xl text-red-300">ܬܪܝ</p><p class="text-gray-400">trein</p></div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg"><p class="aramaic text-2xl text-red-300">ܬܠܬ</p><p class="text-gray-400">tlath</p></div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg"><p class="aramaic text-2xl text-red-300">ܐܪܒܥ</p><p class="text-gray-400">arba</p></div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg"><p class="aramaic text-2xl text-red-300">ܚܡܫ</p><p class="text-gray-400">ḥamash</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-pen-fancy text-red-400"></i> Mashhur Iboralar
+                    </h2>
+                    <div class="space-y-4">
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <p class="aramaic text-3xl text-red-300 mb-3">ܐܒܐ ܠܢ</p>
+                            <p class="text-gray-300 italic mb-2">Aba lano</p>
+                            <p class="text-gray-400">"Otamiz" - Iso Masihning so'zlari</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <p class="aramaic text-3xl text-red-300 mb-3">ܫܠܡ ܥܠܝܟ</p>
+                            <p class="text-gray-300 italic mb-2">Shlama alakh</p>
+                            <p class="text-gray-400">"Seni tinchlik bo'lsin" - Qadimiy salomlashish</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-gray-800 rounded-2xl p-6 sticky top-24">
+                    <h3 class="ancient-font text-xl font-bold text-white mb-4">📊 Hozirgi Foydalanish</h3>
+                    <div class="space-y-4">
+                        <div class="bg-green-900/30 border border-green-500/30 rounded-lg p-4">
+                            <p class="text-green-400 font-bold mb-2">✅ Hozirda Qo'llaniladi</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Suriyaniy pravoslav cherkovi</li>
+                                <li>• Assiriy cherkovi</li>
+                                <li>• Maronit cherkovi</li>
+                            </ul>
+                        </div>
+                        <div class="bg-red-900/30 border border-red-500/30 rounded-lg p-4">
+                            <p class="text-red-400 font-bold mb-2">🔬 Arxeologiya uchun</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Qadimgi yozuvlarni o'qish</li>
+                                <li>• Diniy matnlar</li>
+                                <li>• Tolmud parchaqlari</li>
+                            </ul>
+                        </div>
+                        <div class="bg-orange-900/30 border border-orange-500/30 rounded-lg p-4">
+                            <p class="text-orange-400 font-bold mb-2">📚 O'rganish Manbalari</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Learn Aramaic</li>
+                                <li>• SyrCOM (Syriac computing)</li>
+                                <li>• Peshitta Text</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-950 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <a href="index.html" class="inline-flex items-center gap-2 text-red-400 hover:text-red-300 transition">
+                <i class="fas fa-arrow-left"></i> Bosh sahifaga qaytish
+            </a>
+            <p class="text-gray-500 text-sm mt-4">&copy; 2026 Qadimiy Tillarium</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanskrit - Qadimiy Tillarium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+        .ancient-font { font-family: 'Cinzel', serif; }
+        .devanagari { font-family: 'Noto Sans Devanagari', sans-serif; }
+        body { font-family: 'Lato', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #9a3412 0%, #ea580c 25%, #f97316 50%, #9a3412 100%); }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(249, 115, 22, 0.3); }
+        .lesson-card { background: linear-gradient(145deg, rgba(154, 52, 18, 0.6), rgba(234, 88, 12, 0.4)); }
+        .glow { box-shadow: 0 0 30px rgba(249, 115, 22, 0.3); }
+    </style>
+</head>
+<body class="bg-gray-900">
+    <nav class="fixed top-0 w-full bg-gray-900/95 backdrop-blur-md shadow-xl z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between py-3">
+                <a href="index.html" class="flex items-center gap-3 mb-3 md:mb-0">
+                    <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-scroll text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-white ancient-font">Qadimiy Tillarium</h1>
+                        <p class="text-xs text-gray-400">Arxeologlar Uchun</p>
+                    </div>
+                </a>
+                <div class="flex flex-wrap justify-center gap-1 md:gap-2">
+                    <a href="greek.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-purple-600/30 rounded-lg transition">🇬🇷 Yunon</a>
+                    <a href="latin.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-blue-600/30 rounded-lg transition">🇮🇹 Lotin</a>
+                    <a href="sanskrit.html" class="px-3 py-2 text-sm bg-orange-600 text-white rounded-lg">🇮🇳 Sanskrit</a>
+                    <a href="old-turkic.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-green-600/30 rounded-lg transition">🐎 Eski Turk</a>
+                    <a href="old-uzbek.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-amber-600/30 rounded-lg transition">🇺🇿 Eski O'zbek</a>
+                    <a href="aramaic.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-red-600/30 rounded-lg transition">☪️ Aramcha</a>
+                    <a href="egyptian.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-gray-600/30 rounded-lg transition">🇪🇬 Misrcha</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient pt-28 pb-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <span class="text-7xl mb-4 block">🇮🇳</span>
+                <h1 class="ancient-font text-5xl md:text-6xl font-bold text-white mb-4">Sanskrit</h1>
+                <p class="text-xl text-orange-100 max-w-2xl mx-auto">संस्कृतम् - "Shunday bezatilgan til" - Vedalar va yoga tili</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <div class="grid lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 space-y-8">
+                <section class="bg-gray-800 rounded-2xl p-8 glow">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-info-circle text-orange-400"></i> Til Haqida Umumiy Ma'lumot
+                    </h2>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-orange-400 font-bold mb-2">🗣️ Nomi</h3>
+                            <p class="text-gray-300">संस्कृत (Sanskrit)</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-orange-400 font-bold mb-2">📅 Davr</h3>
+                            <p class="text-gray-300">Miloddan avvalgi 2000 - 14-asr</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-orange-400 font-bold mb-2">🌍 Oilasi</h3>
+                            <p class="text-gray-300">Hind-Avropa, Hind-Iran</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-orange-400 font-bold mb-2">🏛️ Yozuv</h3>
+                            <p class="text-gray-300">Devanagari (देवनागरी)</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-orange-400 font-bold mb-2">👤 Yaratuvchi</h3>
+                            <p class="text-gray-300">Patanjali (grammatika)</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-orange-400 font-bold mb-2">📍 Mamlakat</h3>
+                            <p class="text-gray-300">Hindiston, Nepal</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-history text-orange-400"></i> Tarix
+                    </h2>
+                    <div class="space-y-4 text-gray-300">
+                        <p>Sanskrit - eng qadimgi Hind-Avropa tillaridan biri. Vedalar, Upanishadlar, Ramayana va Mahabharata shu tilda yozilgan. Sanskrit "to'liq shakllangan til" ma'nosini bildiradi.</p>
+                        <div class="grid md:grid-cols-2 gap-4 mt-6">
+                            <div class="bg-orange-900/30 border border-orange-500/30 rounded-xl p-4">
+                                <h4 class="text-orange-400 font-bold mb-2">Rigveda</h4>
+                                <p class="text-sm">Miloddan avvalgi 1500. Eng qadimgi Vedalar.</p>
+                            </div>
+                            <div class="bg-amber-900/30 border border-amber-500/30 rounded-xl p-4">
+                                <h4 class="text-amber-400 font-bold mb-2">Klassik Sanskrit</h4>
+                                <p class="text-sm">Milodiy 4-asr. Kalidasa, Chanakya asarlari.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-book text-orange-400"></i> Devanagari Yozuvi (देवनागरी)
+                    </h2>
+                    <div class="space-y-4 mb-6">
+                        <div class="bg-gray-700/50 rounded-lg p-4">
+                            <h4 class="text-orange-400 font-bold mb-3">Saklaydigan undoshlar (Vyañjana):</h4>
+                            <div class="grid grid-cols-7 gap-2">
+                                <div class="text-center p-2 bg-gray-600/50 rounded">क ka</div>
+                                <div class="text-center p-2 bg-gray-600/50 rounded">ख kha</div>
+                                <div class="text-center p-2 bg-gray-600/50 rounded">ग ga</div>
+                                <div class="text-center p-2 bg-gray-600/50 rounded">घ gha</div>
+                                <div class="text-center p-2 bg-gray-600/50 rounded">च ca</div>
+                                <div class="text-center p-2 bg-gray-600/50 rounded">छ cha</div>
+                                <div class="text-center p-2 bg-gray-600/50 rounded">ज ja</div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-lg p-4">
+                            <h4 class="text-orange-400 font-bold mb-3">Saklaydigan unlilar (Svar):</h4>
+                            <div class="grid grid-cols-5 gap-2">
+                                <div class="text-center p-2 bg-orange-600/50 rounded">अ a</div>
+                                <div class="text-center p-2 bg-orange-600/50 rounded">आ ā</div>
+                                <div class="text-center p-2 bg-orange-600/50 rounded">इ i</div>
+                                <div class="text-center p-2 bg-orange-600/50 rounded">ई ī</div>
+                                <div class="text-center p-2 bg-orange-600/50 rounded">उ u</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-graduation-cap text-orange-400"></i> Boshlang'ich Darslar
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 1-Dars: Asosiy So'zlar</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="devanagari text-3xl text-orange-300 mb-2">नमः (Namaḥ)</p>
+                                    <p class="text-gray-400">Salom / Namaste</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="devanagari text-3xl text-orange-300 mb-2">असित (Asti)</p>
+                                    <p class="text-gray-400">Bor / Mavjud</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 2-Dars: Yoga atamalari</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="devanagari text-3xl text-orange-300 mb-2">योग (Yoga)</p>
+                                    <p class="text-gray-400">Birlashish, yoga</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="devanagari text-3xl text-orange-300 mb-2">ध्यान (Dhyāna)</p>
+                                    <p class="text-gray-400">Meditatsiya</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 3-Dars: Raqamlar</h3>
+                            <div class="grid grid-cols-5 gap-3">
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg"><p class="devanagari text-2xl text-orange-300">१</p><p class="text-gray-400">eka</p></div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg"><p class="devanagari text-2xl text-orange-300">२</p><p class="text-gray-400">dvi</p></div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg"><p class="devanagari text-2xl text-orange-300">३</p><p class="text-gray-400">tri</p></div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg"><p class="devanagari text-2xl text-orange-300">४</p><p class="text-gray-400">chatvari</p></div>
+                                <div class="text-center p-3 bg-gray-700/30 rounded-lg"><p class="devanagari text-2xl text-orange-300">५</p><p class="text-gray-400">pancha</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-om text-orange-400"></i> Mashhur Iboralar
+                    </h2>
+                    <div class="space-y-4">
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <p class="devanagari text-3xl text-orange-300 mb-3">सत्यमेव जयते</p>
+                            <p class="text-gray-300 italic mb-2">Satyam Eva Jayate</p>
+                            <p class="text-gray-400">"Haqiqat g'olib bo'ladi" - Hindiston gerbidan</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <p class="devanagari text-3xl text-orange-300 mb-3">अहिंसा परमो धर्मः</p>
+                            <p class="text-gray-300 italic mb-2">Ahimsā Paramo Dharmaḥ</p>
+                            <p class="text-gray-400">"Zo'ravonlikka emas - eng oliy qonun"</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-gray-800 rounded-2xl p-6 sticky top-24">
+                    <h3 class="ancient-font text-xl font-bold text-white mb-4">📊 Hozirgi Foydalanish</h3>
+                    <div class="space-y-4">
+                        <div class="bg-green-900/30 border border-green-500/30 rounded-lg p-4">
+                            <p class="text-green-400 font-bold mb-2">✅ Qo'llaniladi</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Hindiston ilmiy tillari</li>
+                                <li>• Vedik adabiyot</li>
+                                <li>• Yoga va meditatsiya</li>
+                                <li>• Din (Hinduizm, Buddizm)</li>
+                            </ul>
+                        </div>
+                        <div class="bg-orange-900/30 border border-orange-500/30 rounded-lg p-4">
+                            <p class="text-orange-400 font-bold mb-2">🔬 Arxeologiya uchun</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Qadimgi yozuvlarni o'qish</li>
+                                <li>• Ashoka yozuvlari</li>
+                                <li>• G Fargo va boshqalar</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-950 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <a href="index.html" class="inline-flex items-center gap-2 text-orange-400 hover:text-orange-300 transition">
+                <i class="fas fa-arrow-left"></i> Bosh sahifaga qaytish
+            </a>
+            <p class="text-gray-500 text-sm mt-4">&copy; 2026 Qadimiy Tillarium</p>
+        </div>
+    </footer>
+</body>
+</html>

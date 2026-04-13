@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lotin Tili - Qadimiy Tillarium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+        .ancient-font { font-family: 'Cinzel', serif; }
+        body { font-family: 'Lato', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 25%, #3b82f6 50%, #1e3a5f 100%); }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(59, 130, 246, 0.3); }
+        .lesson-card { background: linear-gradient(145deg, rgba(30, 58, 95, 0.6), rgba(29, 78, 216, 0.4)); }
+        .glow { box-shadow: 0 0 30px rgba(59, 130, 246, 0.3); }
+    </style>
+</head>
+<body class="bg-gray-900">
+    <nav class="fixed top-0 w-full bg-gray-900/95 backdrop-blur-md shadow-xl z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between py-3">
+                <a href="index.html" class="flex items-center gap-3 mb-3 md:mb-0">
+                    <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-scroll text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-white ancient-font">Qadimiy Tillarium</h1>
+                        <p class="text-xs text-gray-400">Arxeologlar Uchun</p>
+                    </div>
+                </a>
+                <div class="flex flex-wrap justify-center gap-1 md:gap-2">
+                    <a href="greek.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-purple-600/30 rounded-lg transition">🇬🇷 Yunon</a>
+                    <a href="latin.html" class="px-3 py-2 text-sm bg-blue-600 text-white rounded-lg">🇮🇹 Lotin</a>
+                    <a href="sanskrit.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-orange-600/30 rounded-lg transition">🇮🇳 Sanskrit</a>
+                    <a href="old-turkic.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-green-600/30 rounded-lg transition">🐎 Eski Turk</a>
+                    <a href="old-uzbek.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-amber-600/30 rounded-lg transition">🇺🇿 Eski O'zbek</a>
+                    <a href="aramaic.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-red-600/30 rounded-lg transition">☪️ Aramcha</a>
+                    <a href="egyptian.html" class="px-3 py-2 text-sm text-gray-300 hover:bg-gray-600/30 rounded-lg transition">🇪🇬 Misrcha</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-gradient pt-28 pb-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <span class="text-7xl mb-4 block">🇮🇹</span>
+                <h1 class="ancient-font text-5xl md:text-6xl font-bold text-white mb-4">Lotin Tili</h1>
+                <p class="text-xl text-blue-200 max-w-2xl mx-auto">Lingua Latina - Rim Imperiyasining va Yevropa tillarining ajdodi</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <div class="grid lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 space-y-8">
+                <section class="bg-gray-800 rounded-2xl p-8 glow">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-info-circle text-blue-400"></i> Til Haqida Umumiy Ma'lumot
+                    </h2>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-blue-400 font-bold mb-2">🗣️ Nomi</h3>
+                            <p class="text-gray-300">Lingua Latina</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-blue-400 font-bold mb-2">📅 Davr</h3>
+                            <p class="text-gray-300">Miloddan avvalgi 600 - Milodiy 600</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-blue-400 font-bold mb-2">🌍 Oilasi</h3>
+                            <p class="text-gray-300">Hind-Yevropa, Italik tarmoq</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-blue-400 font-bold mb-2">🏛️ Yozuv</h3>
+                            <p class="text-gray-300">Lotin alifbosi (A, B, C...)</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-blue-400 font-bold mb-2">👤 Yaratuvchi</h3>
+                            <p class="text-gray-300">Noma'lum - Rim xalqi</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <h3 class="text-blue-400 font-bold mb-2">📍 Mamlakat</h3>
+                            <p class="text-gray-300">Qadimgi Rim Imperiyasi</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-history text-blue-400"></i> Tarix va Rivojlanish
+                    </h2>
+                    <div class="space-y-4 text-gray-300">
+                        <p>Lotin tili - zamonaviy Yevropa tillarining aksariyatining asoschisi hisoblanadi. Fransiya, Ispaniya, Italyan, Ruminiya tillari lotinchadan kelib chiqqan.</p>
+                        <div class="grid md:grid-cols-3 gap-4 mt-6">
+                            <div class="bg-blue-900/30 border border-blue-500/30 rounded-xl p-4">
+                                <h4 class="text-blue-400 font-bold mb-2">Qadimgi Lotin</h4>
+                                <p class="text-sm">Miloddan avvalgi 600 - 200. Diniy va qonuniy matnlar.</p>
+                            </div>
+                            <div class="bg-indigo-900/30 border border-indigo-500/30 rounded-xl p-4">
+                                <h4 class="text-indigo-400 font-bold mb-2">Klassik Lotin</h4>
+                                <p class="text-sm">Miloddan avvalgi 200 - Milodiy 200. adabiy til.</p>
+                            </div>
+                            <div class="bg-purple-900/30 border border-purple-500/30 rounded-xl p-4">
+                                <h4 class="text-purple-400 font-bold mb-2">Vulgar Lotin</h3>
+                                <p class="text-sm">Milodiy 200 - 600. Xalq tili.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-book text-blue-400"></i> Alfavit va Asosiy Harflar
+                    </h2>
+                    <div class="grid grid-cols-6 md:grid-cols-13 gap-3">
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">A a</div><div class="text-xs text-blue-400">a</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">B b</div><div class="text-xs text-blue-400">be</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">C c</div><div class="text-xs text-blue-400">ke</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">D d</div><div class="text-xs text-blue-400">de</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">E e</div><div class="text-xs text-blue-400">e</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">F f</div><div class="text-xs text-blue-400">ef</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">G g</div><div class="text-xs text-blue-400">ge</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">H h</div><div class="text-xs text-blue-400">ha</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">I i</div><div class="text-xs text-blue-400">i</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">K k</div><div class="text-xs text-blue-400">ka</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">L l</div><div class="text-xs text-blue-400">el</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">M m</div><div class="text-xs text-blue-400">em</div></div>
+                        <div class="bg-gray-700/50 rounded-lg p-3 text-center"><div class="text-2xl text-white mb-1">N n</div><div class="text-xs text-blue-400">en</div></div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-graduation-cap text-blue-400"></i> Boshlang'ich Darslar
+                    </h2>
+                    <div class="space-y-6">
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 1-Dars: Salomlashish</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="text-blue-400 font-bold mb-2">Oddiy:</p>
+                                    <p class="text-2xl text-white ancient-font">Salve</p>
+                                    <p class="text-gray-400 mt-2">Ma'nosi: Salom</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="text-blue-400 font-bold mb-2">Rasmiy:</p>
+                                    <p class="text-2xl text-white ancient-font">Ave</p>
+                                    <p class="text-gray-400 mt-2">Ma'nosi: Xayrli kun</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 2-Dars: Minnatdorchilik</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="text-blue-400 font-bold mb-2">Lotincha:</p>
+                                    <p class="text-2xl text-white ancient-font">Gratias tibi ago</p>
+                                    <p class="text-gray-400 mt-2">Ma'nosi: Senga rahmat</p>
+                                </div>
+                                <div class="bg-gray-700/30 rounded-lg p-4">
+                                    <p class="text-blue-400 font-bold mb-2">Qisqacha:</p>
+                                    <p class="text-2xl text-white ancient-font">Gracias</p>
+                                    <p class="text-gray-400 mt-2">Ma'nosi: Rahmat</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lesson-card rounded-xl p-6 card-hover transition">
+                            <h3 class="text-xl font-bold text-white mb-4">📚 3-Dars: Ha va Yo'q</h3>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="bg-green-900/30 rounded-lg p-4 border border-green-500/30">
+                                    <p class="text-green-400 font-bold mb-2">✓ Ha:</p>
+                                    <p class="text-2xl text-white ancient-font">Ita / Etiam</p>
+                                    <p class="text-gray-400 mt-2">Ha / Shunday ham</p>
+                                </div>
+                                <div class="bg-red-900/30 rounded-lg p-4 border border-red-500/30">
+                                    <p class="text-red-400 font-bold mb-2">✗ Yo'q:</p>
+                                    <p class="text-2xl text-white ancient-font">Non / Minime</p>
+                                    <p class="text-gray-400 mt-2">Yo'q / Hech qachon emas</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bg-gray-800 rounded-2xl p-8">
+                    <h2 class="ancient-font text-2xl font-bold text-white mb-6 flex items-center gap-3">
+                        <i class="fas fa-pen-fancy text-blue-400"></i> Mashhur Iboralar
+                    </h2>
+                    <div class="space-y-4">
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <p class="text-2xl text-blue-300 ancient-font mb-3">«Veni, Vidi, Vici»</p>
+                            <p class="text-gray-300 italic mb-2">Yulius Sezar</p>
+                            <p class="text-gray-400">"Keldim, Ko'rdim, Yengdim"</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <p class="text-2xl text-blue-300 ancient-font mb-3">«Carpe Diem»</p>
+                            <p class="text-gray-300 italic mb-2">Horatius</p>
+                            <p class="text-gray-400">"Kunni tut" - Umrni bahona qil</p>
+                        </div>
+                        <div class="bg-gray-700/50 rounded-xl p-5">
+                            <p class="text-2xl text-blue-300 ancient-font mb-3">«Cogito Ergo Sum»</p>
+                            <p class="text-gray-300 italic mb-2">Rene Dekart</p>
+                            <p class="text-gray-400">"Fikreyman, demak men mavjudman"</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="space-y-6">
+                <div class="bg-gray-800 rounded-2xl p-6 sticky top-24">
+                    <h3 class="ancient-font text-xl font-bold text-white mb-4">📊 Hozirgi Foydalanish</h3>
+                    <div class="space-y-4">
+                        <div class="bg-green-900/30 border border-green-500/30 rounded-lg p-4">
+                            <p class="text-green-400 font-bold mb-2">✅ Hozirda Qo'llaniladi</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Vatikandar rasmiy tili</li>
+                                <li>• Katolik cherkovi</li>
+                                <li>• Huquq va tibbiyot</li>
+                                <li>• Ilmiy tasnif (taxonomy)</li>
+                            </ul>
+                        </div>
+                        <div class="bg-blue-900/30 border border-blue-500/30 rounded-lg p-4">
+                            <p class="text-blue-400 font-bold mb-2">🔬 Arxeologiya uchun</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• Qadimgi yozuvlarni o'qish</li>
+                                <li>• Rim yodgorliklari</li>
+                                <li>• Pompey va Vezuviy matnlari</li>
+                            </ul>
+                        </div>
+                        <div class="bg-purple-900/30 border border-purple-500/30 rounded-lg p-4">
+                            <p class="text-purple-400 font-bold mb-2">📚 O'rganish Manbalari</p>
+                            <ul class="text-gray-300 text-sm space-y-1">
+                                <li>• LLPSI (Lingua Latina)</li>
+                                <li>• Duolingo Latin</li>
+                                <li>• Latin Library</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-blue-600 to-indigo-600 rounded-2xl p-6">
+                    <h3 class="ancient-font text-xl font-bold text-white mb-4">💡 Bilimingizni Sinab Ko'ring</h3>
+                    <div class="bg-white/10 rounded-lg p-4">
+                        <p class="text-white font-medium mb-3">"Keldim, Ko'rdim, Yengdim" lotincha?</p>
+                        <button onclick="this.classList.add('bg-green-600'); this.classList.remove('bg-white/20')" class="w-full bg-white/20 hover:bg-white/30 text-white py-2 rounded-lg transition mb-2">Veni, Vidi, Vici</button>
+                        <button onclick="this.classList.add('bg-red-600'); this.classList.remove('bg-white/20')" class="w-full bg-white/20 hover:bg-white/30 text-white py-2 rounded-lg transition mb-2">Carpe Diem</button>
+                        <button onclick="this.classList.add('bg-red-600'); this.classList.remove('bg-white/20')" class="w-full bg-white/20 hover:bg-white/30 text-white py-2 rounded-lg transition">Cogito Ergo Sum</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-gray-950 text-white py-8 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <a href="index.html" class="inline-flex items-center gap-2 text-blue-400 hover:text-blue-300 transition">
+                <i class="fas fa-arrow-left"></i> Bosh sahifaga qaytish
+            </a>
+            <p class="text-gray-500 text-sm mt-4">&copy; 2026 Qadimiy Tillarium</p>
+        </div>
+    </footer>
+</body>
+</html>
